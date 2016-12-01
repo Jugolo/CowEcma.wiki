@@ -7,5 +7,7 @@ If the pull request doesn't fit to this rull set the bot will automatically clos
 Sample of how the pull request body should look at
 
 [New]Just append new thing
+
 [Change]Change a little
+
 [Bugfix]Removed a bug
